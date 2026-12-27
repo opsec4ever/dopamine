@@ -1,0 +1,11 @@
+sudo apt install opsec
+opsec = clear cache
+bypass goguardian = yes
+bypass litespeed = yess
+run hack = yes
+exploit kernel = ye
+
+run dopamineSU.HackSELinux()
+  selinux hacking
+  add the selinux policies
+  and ye wtv
